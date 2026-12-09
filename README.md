@@ -68,9 +68,10 @@ npm install
 
 # Set up environment variables
 cp .env.example .env
-# Edit .env with your database URL and API keys
+# Edit .env with your PostgreSQL password, generated secrets, and Google AI API key
 
-# Set up the database
+# Create the PostgreSQL database named in DATABASE_URL (smart_routing_db by default),
+# then set up its schema and demo data
 npm run db:generate
 npm run db:push
 npm run db:seed
@@ -80,6 +81,17 @@ npm run dev
 ```
 
 Visit `http://localhost:3000`
+
+### Demo accounts
+
+After seeding, sign in with one of these accounts:
+
+| Role | Username | Password |
+| :--- | :--- | :--- |
+| Admin | `admin` | `admin123` |
+| Moderator | `moderator_dallas` | `moderator123` |
+| Store Register | `store_dallas` | `store123` |
+| Technician | `tech_john` | `tech123` |
 
 ## 📁 Project Structure
 
